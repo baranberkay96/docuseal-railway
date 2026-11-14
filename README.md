@@ -50,7 +50,7 @@ The setup page is never reachable from the internet: while the database has no u
 
 **Custom domain:** add it in Railway, then change the app URL under Settings > Account so signing links use it.
 
-**Resources and plans:** RESOURCES_PLACEHOLDER
+**Resources and plans:** measured idle on Railway: DocuSeal ~180-200 MiB (web server, jobs and its Redis together), Postgres ~80-110 MiB, near-zero CPU; roughly $3-4 per month idle plus volume storage. Both services fit the Trial plan (1 GB per service). DocuSeal also started and kept its documents with a 0.5 GB limit (Free plan); very large PDFs or many signers at once need more memory, so raise the limit if you see restarts.
 
 **Backups:** enable Railway volume backups for both the DocuSeal and the Postgres volume; signed documents live on the DocuSeal volume, their records in Postgres.
 
