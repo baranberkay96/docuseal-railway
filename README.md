@@ -1,5 +1,7 @@
 # Deploy and Host DocuSeal with Railway
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/docuseal-3-document-signing-postgres?referralCode=20H68q)
+
 DocuSeal is an open-source platform for creating fillable PDF forms and collecting electronic signatures. This community template runs the official DocuSeal 3 image with PostgreSQL, a persistent volume for documents, a pinned version and an admin account created for you before the instance goes public.
 
 ## About Hosting DocuSeal
