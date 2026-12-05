@@ -1,10 +1,10 @@
-# DocuSeal 3 Document Signing (Postgres): Railway template spec
+# DocuSeal Document Signing (Postgres): Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **DocuSeal 3 Document Signing (Postgres)** (38 chars) |
+| Name | **DocuSeal Document Signing (Postgres)** (38 chars) |
 | Description | Self-hosted e-signature: PDF forms, signing links, audit log. Postgres. (71 chars) |
 | Category | Other |
 | Tags | docuseal, e-signature, document-signing, docusign-alternative, pdf, postgres |

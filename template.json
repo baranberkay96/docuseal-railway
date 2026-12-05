@@ -1,5 +1,5 @@
 {
-  "name": "DocuSeal 3 Document Signing (Postgres)",
+  "name": "DocuSeal Document Signing (Postgres)",
   "idSeed": "DocuSeal 3 Document Signing (Postgres)",
   "description": "Self-hosted e-signature: PDF forms, signing links, audit log. Postgres.",
   "category": "Other",
